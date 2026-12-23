@@ -1,0 +1,20 @@
+const { chromium } = require("playwright-core");
+(async () => {
+  const b = await chromium.launch({ channel: "msedge" });
+  const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
+  await p.goto("file:///C:/Users/Obl1Que/Desktop/site/index.html", { waitUntil: "load" });
+  await p.waitForTimeout(800);
+  const st = () => p.evaluate(() => { const t = document.getElementById("price-track"); return { sl: Math.round(t.scrollLeft), sw: t.scrollWidth, cw: t.clientWidth, dots: document.querySelectorAll(".price-dot").length, active: Array.from(document.querySelectorAll(".price-dot")).findIndex((d) => d.classList.contains("is-active")), prev: document.querySelector(".price-prev").disabled, next: document.querySelector(".price-next").disabled, titles: Array.from(document.querySelectorAll(".price-card h3")).map((h) => h.textContent) }; });
+  console.log("initial 1440:", JSON.stringify(await st()));
+  await p.locator(".price-next").click(); await p.waitForTimeout(900);
+  console.log("after next:", JSON.stringify(await st()));
+  await p.locator(".price-next").click(); await p.waitForTimeout(900);
+  console.log("after next2:", JSON.stringify(await st()));
+  await p.locator(".price-dot").first().click(); await p.waitForTimeout(900);
+  console.log("after dot0:", JSON.stringify(await st()));
+  await p.setViewportSize({ width: 768, height: 900 }); await p.waitForTimeout(500);
+  console.log("at 768:", JSON.stringify(await st()));
+  await p.setViewportSize({ width: 390, height: 844 }); await p.waitForTimeout(500);
+  console.log("at 390:", JSON.stringify(await st()));
+  await b.close();
+})().catch((e) => { console.error(e); process.exit(1); });

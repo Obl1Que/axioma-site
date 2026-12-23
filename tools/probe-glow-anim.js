@@ -1,0 +1,24 @@
+const { chromium } = require("playwright-core");
+(async () => {
+  const b = await chromium.launch({ channel: "msedge" });
+  const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
+  await p.goto("file:///C:/Users/Obl1Que/Desktop/site/index.html", { waitUntil: "load" });
+  await p.waitForTimeout(700);
+  const t = () => p.evaluate(() => ["hero-halo", "about-halo"].map((c) => { const cs = getComputedStyle(document.querySelector("." + c)); return { c, anim: cs.animationName, dur: cs.animationDuration, tr: cs.transform }; }));
+  const t0 = await t();
+  await p.waitForTimeout(2500);
+  const t1 = await t();
+  console.log(JSON.stringify(t0));
+  console.log(JSON.stringify(t1));
+  await p.close();
+  const m = await b.newPage({ viewport: { width: 390, height: 844 } });
+  await m.goto("file:///C:/Users/Obl1Que/Desktop/site/index.html", { waitUntil: "load" });
+  await m.waitForTimeout(700);
+  await m.evaluate(() => document.querySelectorAll("[data-reveal]").forEach((el) => el.classList.add("in")));
+  await m.waitForTimeout(500);
+  await m.screenshot({ path: "C:/Users/Obl1Que/Desktop/site/screenshots/27-mobile-hero-top.png" });
+  await m.evaluate(() => window.scrollTo({ top: document.querySelector(".about-grid").getBoundingClientRect().top + scrollY - 70, behavior: "instant" }));
+  await m.waitForTimeout(300);
+  await m.screenshot({ path: "C:/Users/Obl1Que/Desktop/site/screenshots/27-mobile-about.png" });
+  await b.close();
+})().catch((e) => { console.error(e); process.exit(1); });

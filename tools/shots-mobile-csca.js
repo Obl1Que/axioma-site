@@ -1,0 +1,21 @@
+const { chromium } = require("playwright-core");
+const path = require("path");
+const SITE = "C:/Users/Obl1Que/Desktop/site";
+const URL = "file:///" + SITE + "/index.html";
+const OUT = path.join(SITE, "screenshots");
+(async () => {
+  const b = await chromium.launch({ channel: "msedge" });
+  const p = await b.newPage({ viewport: { width: 390, height: 844 } });
+  await p.goto(URL, { waitUntil: "load" });
+  await p.waitForTimeout(900);
+  await p.evaluate(() => document.querySelectorAll("[data-reveal]").forEach((el) => el.classList.add("in")));
+  await p.waitForTimeout(500);
+  await p.evaluate(() => { const el = document.querySelector(".csca-art"); window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - 60, behavior: "instant" }); });
+  await p.waitForTimeout(300);
+  await p.screenshot({ path: path.join(OUT, "18m-section-csca-art.png") });
+  await p.evaluate(() => { const el = document.querySelector(".reviews-head"); window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - 60, behavior: "instant" }); });
+  await p.waitForTimeout(300);
+  await p.screenshot({ path: path.join(OUT, "18m-section-reviews-head.png") });
+  console.log("done");
+  await b.close();
+})().catch((e) => { console.error("FATAL", e); process.exit(1); });

@@ -1,0 +1,20 @@
+const { chromium } = require("playwright-core");
+(async () => {
+  const b = await chromium.launch({ channel: "msedge" });
+  const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
+  await p.goto("file:///C:/Users/Obl1Que/Desktop/site/index.html", { waitUntil: "load" });
+  await p.waitForTimeout(800);
+  await p.evaluate(() => window.scrollTo({ top: document.querySelector(".csca").getBoundingClientRect().top + scrollY, behavior: "instant" }));
+  await p.waitForTimeout(300);
+  const snap = () => p.evaluate(() => Array.from(document.querySelectorAll(".csca-glyphs span")).map((el) => { const r = el.getBoundingClientRect(); const cs = getComputedStyle(el); return { t: el.textContent.slice(0,6), x: Math.round(r.x), y: Math.round(r.y), gdx: el.style.getPropertyValue("--gdx"), gdy: el.style.getPropertyValue("--gdy"), dur: cs.animationDuration, tr: cs.transform.slice(0, 40) }; }));
+  const a = await snap();
+  await p.waitForTimeout(2000);
+  const b2 = await snap();
+  let moved = 0;
+  a.forEach((s0, i) => { const d = Math.hypot(b2[i].x - s0.x, b2[i].y - s0.y); if (d > 0.5) moved++; if (i < 8) console.log(i, s0.t, "d:", Math.round(d), "gdx:", s0.gdx, "gdy:", s0.gdy, "dur:", s0.dur); });
+  console.log("moved in 2s:", moved, "/", a.length);
+  console.log("vars sample:", JSON.stringify(a.slice(0,6).map(z => [z.gdx,z.gdy,z.dur])));
+  const rm = await p.evaluate(() => matchMedia("(prefers-reduced-motion: reduce)").matches);
+  console.log("reducedMotion:", rm);
+  await b.close();
+})().catch((e) => { console.error(e); process.exit(1); });

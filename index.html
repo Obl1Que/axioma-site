@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Аксиома — репетитор по математике и информатике | ОГЭ · ЕГЭ · CSCA</title>
+  <meta name="description" content="Репетитор по математике и информатике для 4–11 классов. Подготовка к ОГЭ, ЕГЭ и экзамену CSCA для поступления в вузы Китая. Индивидуально и в мини-группах 2–4 человека.">
+  <meta property="og:title" content="Аксиома — репетитор по математике и информатике">
+  <meta property="og:description" content="ОГЭ, ЕГЭ, CSCA — понятно, интересно, на результат. Индивидуально и в мини-группах.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/og-preview.png">
+  <meta name="theme-color" content="#2B6FD8">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Александр Дёжин",
+    "jobTitle": "Репетитор по математике и информатике",
+    "description": "Подготовка к ОГЭ, ЕГЭ и CSCA для учеников 4–11 классов. Индивидуально и в мини-группах.",
+    "image": "img/mascot-main.png",
+    "knowsAbout": ["Математика", "Информатика", "ОГЭ", "ЕГЭ", "CSCA", "Python"]
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main" data-c="brand.skipLink">К содержимому</a>
+
+  <!-- ===== Шапка ===== -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">
+        <span class="logo-mark" aria-hidden="true">π</span>
+        <span class="logo-text">Аксиома<small>репетитор по математике и информатике</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#about">Обо мне</a>
+        <a href="#subjects">Обучение</a>
+        <a href="#pricing">Тарифы</a>
+        <a href="#csca">CSCA</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-sm" data-c="brand.headerCta">Записаться</a>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== Герой ===== -->
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob b1"></span><span class="blob b2"></span>
+        <span class="dot-grid"></span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1 data-reveal data-delay="80" data-c-html="hero.title">Математика и информатика — <span class="hl hl-green">понятно каждому</span></h1>
+          <p class="hero-sub" data-reveal data-delay="160" data-c="hero.subtitle">Готовлю учеников 4–11 классов к ОГЭ, ЕГЭ и экзамену CSCA для поступления в вузы Китая. Объясняю просто и интересно — на живых примерах из учёбы и IT.</p>
+          <div class="hero-actions" data-reveal data-delay="240">
+            <a href="#contact" class="btn btn-primary btn-lg" data-c="hero.primaryBtn">Записаться на урок</a>
+            <a href="#pricing" class="btn btn-outline btn-lg" data-c="hero.secondaryBtn">Смотреть тарифы</a>
+          </div>
+          <div class="hero-stats" data-reveal data-delay="320">
+            <div class="stat"><b><span data-count="6">0</span>+</b><i>лет опыта</i></div>
+            <div class="stat"><b><span data-count="120">0</span>+</b><i>учеников</i></div>
+            <div class="stat"><b><span data-count="85">0</span></b><i>средний балл ЕГЭ</i></div>
+          </div>
+        </div>
+        <div class="hero-art-wrap" data-reveal data-delay="200">
+          <div class="hero-art">
+            <span class="hero-halo" aria-hidden="true"></span>
+            <div class="speech" aria-hidden="true" data-c="hero.speech">Привет! Готовлю к ОГЭ, ЕГЭ и CSCA 👋</div>
+            <img class="hero-cutout" src="img/mascot-main.png" alt="Александр Дёжин — репетитор по математике и информатике" data-c-alt="hero.photoAlt" width="735" height="1486">
+            <span class="chip chip-pi" aria-hidden="true">π ≈ 3,14</span>
+            <span class="chip chip-sqrt" aria-hidden="true">√x</span>
+            <span class="chip chip-sqr" aria-hidden="true">x² + y²</span>
+            <span class="chip chip-code" aria-hidden="true">&lt;/&gt;</span>
+            <div class="hero-pill" data-reveal data-delay="360" data-c="hero.pill">ОГЭ · ЕГЭ · CSCA</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Бегущая строка ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Математика 4–11 класс</span><i>✦</i>
+          <span>ОГЭ</span><i>✦</i>
+          <span>ЕГЭ</span><i>✦</i>
+          <span>Информатика</span><i>✦</i>
+          <span>Python</span><i>✦</i>
+          <span>CSCA — вузы Китая</span><i>✦</i>
+          <span>Группы 2–4 человека</span><i>✦</i>
+          <span>Онлайн-занятия</span><i>✦</i>
+        </div>
+        <div class="marquee-group">
+          <span>Математика 4–11 класс</span><i>✦</i>
+          <span>ОГЭ</span><i>✦</i>
+          <span>ЕГЭ</span><i>✦</i>
+          <span>Информатика</span><i>✦</i>
+          <span>Python</span><i>✦</i>
+          <span>CSCA — вузы Китая</span><i>✦</i>
+          <span>Группы 2–4 человека</span><i>✦</i>
+          <span>Онлайн-занятия</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Обо мне ===== -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow" data-c="about.eyebrow">🙋 Обо мне</span>
+          <h2 data-c-html="about.title">Знакомьтесь — <span class="hl hl-green">Александр</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-photo" data-reveal>
+            <span class="about-halo" aria-hidden="true"></span>
+            <img class="about-cutout" src="img/mascot-all-can.png" alt="Александр Дёжин за рабочим столом: книги, планшет, ноутбук и чашка кофе" data-c-alt="about.photoAlt" width="1501" height="975">
+            <div class="photo-plate">
+              <span class="plate-mark" aria-hidden="true">π</span>
+              <span class="plate-text"><b data-c="about.plateName">Александр Дёжин</b><i data-c="about.plateRole">репетитор · математика и информатика</i></span>
+            </div>
+          </div>
+          <div class="about-text">
+            <p class="lead" data-reveal data-c="about.lead">Я репетитор по математике и информатике. Помогаю ученикам с 4 по 11 класс разобраться в сложных темах, полюбить предмет и сдать экзамены на высокие баллы.</p>
+            <p data-reveal data-c="about.text">Днём я работаю программистом, поэтому знаю, как математика и информатика применяются в реальной жизни — и объясняю именно так: просто, на живых примерах, без скучной зубрёжки.</p>
+            <ul class="check-list">
+              <li data-reveal><span>🎓</span>Высшее техническое образование</li>
+              <li data-reveal><span>💼</span>6 лет преподаю и работаю в IT</li>
+              <li data-reveal><span>🧩</span>Индивидуальная программа под каждого ученика</li>
+              <li data-reveal><span>📊</span>Отчёт родителям после каждого занятия</li>
+            </ul>
+            <div class="about-stats">
+              <div class="mini-stat" data-reveal><b><span data-count="120">0</span>+</b><i>учеников</i></div>
+             <div class="mini-stat" data-reveal><b><span data-count="85">0</span></b><i>средний балл ЕГЭ</i></div>
+              <div class="mini-stat" data-reveal><b><span data-count="6">0</span>+ лет</b><i>опыта преподавания</i></div>
+              <div class="mini-stat" data-reveal><b>4.9★</b><i>оценка родителей</i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Система обучения ===== -->
+    <section class="section subjects" id="subjects">
+      <div class="container">
+        <div class="section-head-row system-head">
+          <img class="head-mascot" src="img/mascot-point.png" alt="" aria-hidden="true" width="826" height="1466" data-reveal>
+          <div class="section-head" data-reveal data-delay="80">
+            <span class="eyebrow" data-c="subjects.eyebrow">🎯 Система обучения</span>
+            <h2 data-c-html="subjects.title">Система обучения, которая <span class="hl hl-blue">доводит до результата</span></h2>
+            <p class="section-sub" data-c="subjects.subtitle">Не набор случайных занятий, а понятный маршрут: от диагностики знаний до результата.</p>
+          </div>
+        </div>
+        <div class="subject-grid system-grid">
+          <article class="subject-card system-card" data-reveal>
+            <div class="system-top">
+              <span class="system-icon si-1" aria-hidden="true">🎓</span>
+              <span class="system-num">01</span>
+            </div>
+            <h3>Преподаватель, который доведёт до результата</h3>
+            <p>Я регулярно повышаю квалификацию: слежу за изменениями ОГЭ, ЕГЭ и CSCA, обновляю материалы и объясняю на реальных примерах из практики программиста.</p>
+          </article>
+          <article class="subject-card system-card" data-reveal data-delay="90">
+            <div class="system-top">
+              <span class="system-icon si-2" aria-hidden="true">🎯</span>
+              <span class="system-num">02</span>
+            </div>
+            <h3>Обучение под цель, а не «по учебнику»</h3>
+            <p>Программы строятся не вокруг абстрактных тем, а под конкретные задачи ученика: подтянуть школу, сдать ОГЭ или ЕГЭ, поступить в вуз Китая с CSCA, разобраться в Python и алгоритмах.</p>
+          </article>
+          <article class="subject-card system-card" data-reveal data-delay="180">
+            <div class="system-top">
+              <span class="system-icon si-3" aria-hidden="true">🗓️</span>
+              <span class="system-num">03</span>
+            </div>
+            <h3>Чёткие сроки и понятный путь</h3>
+            <p>Мы заранее считаем, сколько времени нужно именно вам. Без растягивания обучения и ощущения топтания на месте.</p>
+          </article>
+          <article class="subject-card system-card" data-reveal data-delay="270">
+            <div class="system-top">
+              <span class="system-icon si-4" aria-hidden="true">📈</span>
+              <span class="system-num">04</span>
+            </div>
+            <h3>Контроль прогресса, а не иллюзия обучения</h3>
+            <p>Регулярные срезы, тестирование и понятная шкала прогресса. Вы всегда знаете, на каком вы уровне и куда идёте дальше.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Тарифы ===== -->
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <div class="section-head-row pricing-head">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow" data-c="pricing.eyebrow">💰 Тарифы</span>
+            <h2 data-c-html="pricing.title">Простые тарифы — <span class="txt-orange">честные цены</span></h2>
+            <p class="section-sub" data-c="pricing.subtitle">Математика и информатика стоят одинаково. Выбирайте формат — программу подстрою под вас.</p>
+          </div>
+          <img class="head-mascot" src="img/mascot-calc.png" alt="" aria-hidden="true" width="954" height="1067" data-reveal data-delay="80">
+        </div>
+        <div class="price-carousel">
+          <div class="price-grid" id="price-track" role="group" aria-label="Тарифы">
+          <article class="price-card" data-reveal>
+            <div class="price-tag">Хит выбора</div>
+            <h3>Индивидуально</h3>
+            <div class="price"><b>1600 ₽</b><span>/ 60 минут</span></div>
+            <p class="price-desc">Математика или информатика — один на один с репетитором. С 4 по 11 класс, любые вопросы.</p>
+            <ul class="price-feats">
+              <li>✅ Математика или информатика — без разницы</li>
+              <li>✅ Любая тема: учёба или подготовка к экзамену</li>
+              <li>✅ 4–11 класс</li>
+              <li>✅ Гибкое расписание</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block" data-format="individual">Записаться</a>
+          </article>
+          <article class="price-card price-card-pop" data-reveal data-delay="120">
+            <div class="price-tag tag-yellow">Выгодно</div>
+            <h3>Группа 2–4 человека</h3>
+            <div class="price"><b>1200 ₽</b><span>/ 1 час 20 минут</span></div>
+            <p class="price-desc">Соберите группу из друзей или одноклассников — занимайтесь вместе дешевле и веселее.</p>
+            <ul class="price-feats">
+              <li>✅ Занятие 1 час 20 минут</li>
+              <li>✅ Группа 2–4 человека</li>
+              <li>✅ Друзья и одноклассники вместе</li>
+              <li>✅ Дешевле, чем индивидуально</li>
+            </ul>
+            <div class="price-note">⚠️ Честно: группы собрать непросто. Если у ребёнка есть друг, которому нужны занятия, — это лучший шанс попасть в группу!</div>
+            <a href="#group" class="btn btn-primary btn-block" data-format="group">Собрать группу</a>
+          </article>
+          <article class="price-card" data-reveal data-delay="240">
+            <div class="price-tag tag-red">Вузы Китая</div>
+            <h3>Подготовка к CSCA</h3>
+            <div class="price"><b>2500 ₽</b><span>/ 60 минут</span></div>
+            <p class="price-desc">Или <b>2000 ₽ за 1 час 20 минут в группе</b> — при условии, что соберётся группа. Готовлю к экзамену по математике для поступления в вузы Китая.</p>
+            <ul class="price-feats">
+              <li>✅ Индивидуально или в группе</li>
+              <li>✅ Математика — обязательный предмет CSCA</li>
+              <li>✅ Разбор формата и типов задач</li>
+              <li>✅ Стратегия поступления в Китай</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block" data-format="csca">Начать подготовку</a>
+          </article>
+          </div>
+          <div class="price-nav">
+            <button type="button" class="price-arrow price-prev" aria-label="Предыдущий тариф">←</button>
+            <div class="price-dots"></div>
+            <button type="button" class="price-arrow price-next" aria-label="Следующий тариф">→</button>
+          </div>
+        </div>
+        <p class="pricing-note" data-reveal data-c="pricing.note">💡 Занятия проходят онлайн — из любой точки мира. Оплата — за занятие или абонементом.</p>
+      </div>
+    </section>
+
+    <!-- ===== Призыв собрать группу ===== -->
+    <section class="section group-cta" id="group">
+      <div class="container">
+        <div class="group-banner" data-reveal>
+          <div class="group-text">
+            <span class="eyebrow eyebrow-dark" data-c="group.eyebrow">👨‍👩‍👧‍👦 Родителям</span>
+            <h2 data-c="group.title">Соберите группу — дешевле и веселее!</h2>
+            <p data-c="group.text">Родители, это проще, чем кажется: договоритесь с родителями одноклассников или друзей ребёнка — и отправьте детей заниматься вместе. Беру группы от 2 до 4 человек, не больше.</p>
+            <p class="group-price-line" data-c-html="group.priceLine">Занятие в группе: <b>1200 ₽</b> за 1 час 20 минут — вместо <s>1600 ₽</s> за час индивидуально</p>
+            <div class="group-actions">
+              <a href="#contact" class="btn btn-dark btn-lg" data-format="group">Собрать группу</a>
+              <a href="#contact" class="btn btn-white btn-lg">Задать вопрос</a>
+            </div>
+          </div>
+          <div class="group-art" aria-hidden="true">
+            <img class="group-mascot" src="img/mascot-invite.png" alt="" width="793" height="1486">
+            <div class="g-price">1200 ₽<i>за 1 ч 20 мин</i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CSCA ===== -->
+    <section class="section csca" id="csca">
+      <div class="csca-glyphs" aria-hidden="true">
+        <span>你好！</span>
+        <span>数</span>
+        <span>学</span>
+        <span>学习</span>
+        <span>成功</span>
+        <span>加油</span>
+        <span>中国</span>
+        <span>大学</span>
+        <span>理想</span>
+        <span>未来</span>
+        <span>智慧</span>
+        <span>努力</span>
+        <span>梦</span>
+        <span>知识</span>
+        <span>数学</span>
+        <span>∑</span>
+        <span>∫</span>
+        <span>π</span>
+        <span>∞</span>
+        <span>Δ</span>
+      </div>
+      <div class="container">
+        <div class="csca-grid">
+          <div class="csca-text">
+            <span class="eyebrow eyebrow-dark" data-reveal data-c="csca.eyebrow">🇨🇳 Поступление в Китай</span>
+            <h2 data-reveal data-delay="60" data-c="csca.title">CSCA — ваш пропуск в вузы Китая</h2>
+            <p data-reveal data-delay="120" data-c="csca.paragraphs.0">CSCA (China Scholastic Competency Assessment) — стандартизированный экзамен для иностранных студентов, поступающих на бакалавриат в китайские вузы. С 2026/2027 учебного года его сдают до подачи заявки в университет.</p>
+            <p data-reveal data-delay="180" data-c-html="csca.paragraphs.1">Математика — <b>обязательный предмет CSCA</b> для всех программ. Я готовлю к нему индивидуально или в мини-группе: разбираем формат, типовые задачи и стратегию поступления.</p>
+            <ul class="csca-list" data-reveal data-delay="240">
+              <li>Разбор формата экзамена и типовых задач</li>
+              <li>Математика с нуля до уверенного уровня</li>
+              <li>Стратегия выбора вуза и программы</li>
+              <li>Поддержка на всех этапах поступления</li>
+            </ul>
+            <div class="csca-prices" data-reveal data-delay="300">
+              <div class="csca-price"><b>2500 ₽</b><i>в час · индивидуально</i></div>
+              <div class="csca-price"><b>2000 ₽</b><i>за 1 ч 20 мин · в группе</i></div>
+            </div>
+            <p class="csca-note" data-reveal data-c="csca.note">* групповой тариф — при условии, что соберётся группа</p>
+            <div data-reveal data-delay="360"><a href="#contact" class="btn btn-yellow btn-lg" data-format="csca" data-c="csca.button">Начать подготовку к CSCA</a></div>
+          </div>
+          <div class="csca-art" data-reveal data-delay="150">
+            <img class="csca-mascot" src="img/mascot-china.png" alt="" aria-hidden="true" width="870" height="1483">
+            <div class="china-card doc">
+              <!-- Водяной знак: «China dragon» (Wikimedia Commons, CC BY 3.0, автор Сѕіиа) -->
+              <img class="doc-dragon" src="img/dragon.png" alt="" width="801" height="534" aria-hidden="true">
+              <div class="doc-head">
+                <svg class="doc-flag" viewBox="0 0 60 40" aria-hidden="true" focusable="false">
+                <rect width="60" height="40" rx="3" fill="#DE2910"/>
+                <polygon points="12.0,5.8 13.6,10.8 18.8,10.8 14.6,13.8 16.2,18.8 12.0,15.8 7.8,18.8 9.4,13.8 5.2,10.8 10.4,10.8" fill="#FFDE00"/>
+                <polygon points="22.0,6.8 23.1,5.4 22.2,4.0 23.8,4.6 24.9,3.3 24.8,5.0 26.4,5.7 24.7,6.1 24.6,7.8 23.7,6.4" fill="#FFDE00"/>
+                <polygon points="28.1,11.7 29.7,11.0 29.6,9.3 30.7,10.6 32.3,9.9 31.4,11.4 32.5,12.7 30.9,12.3 29.9,13.8 29.8,12.1" fill="#FFDE00"/>
+                <polygon points="28.3,19.6 30.0,19.7 30.7,18.1 31.1,19.8 32.8,19.9 31.3,20.8 31.8,22.5 30.4,21.4 29.0,22.3 29.6,20.7" fill="#FFDE00"/>
+                <polygon points="22.4,24.7 23.9,25.6 25.2,24.4 24.8,26.1 26.3,27.0 24.6,27.2 24.2,28.9 23.5,27.3 21.8,27.5 23.1,26.3" fill="#FFDE00"/>
+                </svg>
+                <div class="doc-head-text">
+                  <div class="doc-org" data-c="csca.document.org">Китайская Народная Республика</div>
+                  <div class="doc-num" data-c="csca.document.number">Документ № CSCA-2027</div>
+                </div>
+              </div>
+              <div class="doc-rule"></div>
+              <div class="doc-title" data-c="csca.document.title">CSCA</div>
+              <div class="doc-sub" data-c="csca.document.subtitle">China Scholastic Competency Assessment</div>
+              <p class="doc-lead" data-c="csca.document.lead">Экзамен для иностранных студентов, поступающих в вузы Китая</p>
+              <div class="doc-fields">
+                <div class="doc-row"><span>Формат</span><b>60 минут · тесты и задачи</b></div>
+                <div class="doc-row"><span>Уровень</span><b>школьная программа + логика</b></div>
+                <div class="doc-row"><span>Цель</span><b>бакалавриат в Китае</b></div>
+                <div class="doc-row"><span>Предмет</span><b>математика — обязательный</b></div>
+              </div>
+              <div class="doc-foot">
+                <div class="doc-sign">
+                  <i data-c="csca.document.sign">Приёмная комиссия</i>
+                  <span data-c="csca.document.signNote">условия экзамена · 2026/2027</span>
+                </div>
+                <div class="china-stamp" data-c="csca.document.stamp">100%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="uni-band" data-reveal>
+          <div class="uni-band-head">
+            <span class="uni-band-title" data-c-html="csca.uniBandTitle">С CSCA принимают <b>ведущие университеты Китая</b></span>
+            <span class="uni-band-note" data-c="csca.uniBandNote">и десятки других вузов страны</span>
+          </div>
+          <div class="uni-marquee" role="group" aria-label="Университеты Китая, принимающие CSCA">
+            <div class="uni-track uni-track-1">
+              <div class="uni-group">
+                <img class="uni-logo" src="img/uni/uni-01.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-02.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-03.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-04.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-05.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-06.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-07.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-08.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-09.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-10.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-11.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-12.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-13.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-14.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-15.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-16.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-17.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-18.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-19.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-20.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-21.png" alt="" width="128" height="128">
+              </div>
+            </div>
+          </div>
+          <div class="uni-marquee" aria-hidden="true">
+            <div class="uni-track uni-track-2">
+              <div class="uni-group">
+                <img class="uni-logo" src="img/uni/uni-21.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-20.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-19.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-18.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-17.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-16.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-15.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-14.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-13.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-12.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-11.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-10.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-09.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-08.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-07.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-06.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-05.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-04.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-03.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-02.png" alt="" width="128" height="128">
+                <img class="uni-logo" src="img/uni/uni-01.png" alt="" width="128" height="128">
+              </div>
+            </div>
+          </div>
+      </div>
+    </section>
+
+    <!-- ===== Отзывы ===== -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section-head-row reviews-head">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow" data-c="reviews.eyebrow">💬 Отзывы</span>
+            <h2 data-c-html="reviews.title">Что говорят <span class="hl hl-purple">родители и ученики</span></h2>
+          </div>
+          <img class="head-mascot" src="img/mascot-like.png" alt="" aria-hidden="true" width="1022" height="1056" data-reveal data-delay="80">
+        </div>
+        <div class="reviews-grid">
+         <article class="review-card" data-reveal>
+            <div class="stars" role="img" aria-label="Оценка 5 из 5">★★★★★</div>
+            <p>«Дочь пришла с тройкой по алгебре, а через полгода — твёрдая пятёрка. Спасибо за терпение и умение объяснять!»</p>
+            <div class="review-author"><span class="avatar av-1">М</span><div><b>Марина</b><i>мама ученицы 8 класса</i></div></div>
+          </article>
+          <article class="review-card" data-reveal data-delay="120">
+            <div class="stars" role="img" aria-label="Оценка 5 из 5">★★★★★</div>
+            <p>«Готовились к ЕГЭ по информатике. Сдал на 88 баллов — мечтал хотя бы о 80. Очень круто, что всё объясняется на понятных примерах!»</p>
+            <div class="review-author"><span class="avatar av-2">Д</span><div><b>Дима</b><i>ученик 11 класса</i></div></div>
+          </article>
+         <article class="review-card" data-reveal data-delay="240">
+            <div class="stars" role="img" aria-label="Оценка 5 из 5">★★★★★</div>
+            <p>«Сын занимается математикой уже 4 года и всегда ждёт занятия. Это дорогого стоит — спасибо!»</p>
+            <div class="review-author"><span class="avatar av-3">О</span><div><b>Ольга</b><i>мама ученика 6 класса</i></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section faq" id="faq">
+      <div class="container faq-container">
+        <div class="section-head-row faq-head">
+          <img class="head-mascot" src="img/mascot-think.png" alt="" aria-hidden="true" width="664" height="1477" data-reveal>
+          <div class="section-head" data-reveal data-delay="80">
+            <span class="eyebrow" data-c="faq.eyebrow">❓ Вопросы</span>
+            <h2 data-c="faq.title">Частые вопросы</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" data-reveal>
+            <summary>Как проходят занятия?<span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-body"><div><p>Онлайн на удобной платформе с интерактивной доской. После каждого занятия родители получают краткий отчёт о прогрессе.</p></div></div>
+          </details>
+          <details class="faq-item" data-reveal data-delay="60">
+            <summary>С какого класса вы берёте учеников?<span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-body"><div><p>С 4 по 11 класс. Программа строится под цель: подтянуть предмет, подготовиться к ОГЭ, ЕГЭ или экзамену CSCA.</p></div></div>
+          </details>
+          <details class="faq-item" data-reveal data-delay="120">
+            <summary>Как собрать группу?<span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-body"><div><p>Договоритесь с родителями одноклассников или друзей ребёнка. В группе 2–4 человека — темы и темп подбираю под всех участников. Группы формируются нечасто, поэтому тариф выгодный.</p></div></div>
+          </details>
+          <details class="faq-item" data-reveal data-delay="180">
+            <summary>Как записаться на занятие?<span class="faq-icon" aria-hidden="true">+</span></summary>
+            <div class="faq-body"><div><p>Заполните форму ниже или напишите мне напрямую в Telegram, VK, MAX или WhatsApp — отвечаю в течение дня.</p></div></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Запись ===== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow" data-c="contact.eyebrow">📩 Запись</span>
+          <h2 data-c-html="contact.title">Записаться на <span class="hl hl-green">занятие</span></h2>
+          <p class="section-sub" data-c="contact.subtitle">Заполните форму — я свяжусь с вами в течение дня. Или напишите напрямую в мессенджер.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="form-card" data-reveal>
+            <form id="booking-form" novalidate>
+              <div class="form-row">
+                <label class="field">
+                  <span data-c="contact.form.labels.name">Ваше имя *</span>
+                  <input type="text" name="name" placeholder="Например, Анна" data-c-placeholder="contact.form.placeholders.name" required>
+                </label>
+                <label class="field">
+                  <span data-c="contact.form.labels.contact">Телефон или ник в Telegram *</span>
+                  <input type="text" name="contact" placeholder="+7 900 000-00-00 или @nick" data-c-placeholder="contact.form.placeholders.contact" required>
+                </label>
+              </div>
+              <div class="form-row">
+                <label class="field">
+                  <span data-c="contact.form.labels.grade">Класс</span>
+                  <select name="grade">
+                    <option value="">Не выбран</option>
+                    <option>4 класс</option><option>5 класс</option><option>6 класс</option><option>7 класс</option>
+                    <option>8 класс</option><option>9 класс</option><option>10 класс</option><option>11 класс</option>
+                    <option>Выпускник / другое</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span data-c="contact.form.labels.subject">Предмет</span>
+                  <select name="subject">
+                    <option>Математика</option>
+                    <option>Информатика</option>
+                    <option>Математика + информатика</option>
+                  </select>
+                </label>
+              </div>
+              <label class="field">
+                <span data-c="contact.form.labels.format">Формат занятий</span>
+                <select name="format" id="format-select">
+                  <option value="individual">Индивидуально — 1600 ₽ / час</option>
+                  <option value="group">Группа 2–4 человека — 1200 ₽ / 1 ч 20 мин</option>
+                  <option value="csca">CSCA — 2500 ₽ / час (2000 ₽ в группе)</option>
+                </select>
+              </label>
+              <label class="field">
+                <span data-c="contact.form.labels.comment">Комментарий</span>
+                <textarea name="message" rows="4" placeholder="Расскажите о цели: подтянуть предмет, ОГЭ, ЕГЭ, CSCA..." data-c-placeholder="contact.form.placeholders.comment"></textarea>
+              </label>
+              <button type="submit" class="btn btn-primary btn-lg btn-block" data-c="contact.form.submit">Отправить заявку 🚀</button>
+              <p class="form-legal" data-c="contact.form.legal">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+            </form>
+            <div class="form-success" id="form-success" role="status" aria-live="polite" hidden>
+              <img class="success-mascot" src="img/mascot-like.png" alt="" width="1022" height="1056">
+              <h3 data-c="contact.success.title">Заявка отправлена!</h3>
+              <p data-c="contact.success.text">Спасибо! Я свяжусь с вами в ближайшее время. Чтобы ускорить ответ — продублируйте заявку в мессенджер:</p>
+              <div class="success-actions">
+                <a href="#" id="send-tg" class="btn btn-tg" target="_blank" rel="noopener" data-c="contact.success.tg">Отправить в Telegram</a>
+                <a href="#" id="send-wa" class="btn btn-wa" target="_blank" rel="noopener" data-c="contact.success.wa">Отправить в WhatsApp</a>
+              </div>
+              <button class="link-btn" id="form-reset" data-c="contact.success.reset">← Отправить ещё одну заявку</button>
+            </div>
+          </div>
+          <div class="contact-side">
+            <div class="contact-card" data-reveal data-delay="100">
+              <h3 data-c="contact.cardTitle">Свяжитесь со мной</h3>
+              <a class="contact-row" href="https://t.me/aleksandr_tutor" data-contact="telegram" target="_blank" rel="noopener">
+                <span class="c-icon ic-tg" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="12" fill="#fff"/><path fill="#26A5E4" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span>
+                <span class="c-text"><b>Telegram</b><i data-contact-text="telegram">@aleksandr_tutor</i></span>
+              </a>
+              <a class="contact-row" href="https://vk.com/aleksandr_tutor" data-contact="vk" target="_blank" rel="noopener">
+                <span class="c-icon ic-vk" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="5.5" fill="#fff"/><path fill="#0077FF" d="m9.489.004.729-.003h3.564l.73.003.914.01.433.007.418.011.403.014.388.016.374.021.36.025.345.03.333.033c1.74.196 2.933.616 3.833 1.516.9.9 1.32 2.092 1.516 3.833l.034.333.029.346.025.36.02.373.025.588.012.41.013.644.009.915.004.98-.001 3.313-.003.73-.01.914-.007.433-.011.418-.014.403-.016.388-.021.374-.025.36-.03.345-.033.333c-.196 1.74-.616 2.933-1.516 3.833-.9.9-2.092 1.32-3.833 1.516l-.333.034-.346.029-.36.025-.373.02-.588.025-.41.012-.644.013-.915.009-.98.004-3.313-.001-.73-.003-.914-.01-.433-.007-.418-.011-.403-.014-.388-.016-.374-.021-.36-.025-.345-.03-.333-.033c-1.74-.196-2.933-.616-3.833-1.516-.9-.9-1.32-2.092-1.516-3.833l-.034-.333-.029-.346-.025-.36-.02-.373-.025-.588-.012-.41-.013-.644-.009-.915-.004-.98.001-3.313.003-.73.01-.914.007-.433.011-.418.014-.403.016-.388.021-.374.025-.36.03-.345.033-.333c.196-1.74.616-2.933 1.516-3.833.9-.9 2.092-1.32 3.833-1.516l.333-.034.346-.029.36-.025.373-.02.588-.025.41-.012.644-.013.915-.009ZM6.79 7.3H4.05c.13 6.24 3.25 9.99 8.72 9.99h.31v-3.57c2.01.2 3.53 1.67 4.14 3.57h2.84c-.78-2.84-2.83-4.41-4.11-5.01 1.28-.74 3.08-2.54 3.51-4.98h-2.58c-.56 1.98-2.22 3.78-3.8 3.95V7.3H10.5v6.92c-1.6-.4-3.62-2.34-3.71-6.92Z"/></svg></span>
+                <span class="c-text"><b>ВКонтакте</b><i data-contact-text="vk">vk.com/aleksandr_tutor</i></span>
+              </a>
+              <a class="contact-row" href="https://max.ru/aleksandr_tutor" data-contact="max" target="_blank" rel="noopener">
+                <span class="c-icon ic-max" aria-hidden="true"><svg aria-hidden="true" focusable="false" class="brand-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"> <defs> <linearGradient id="mxa-b"> <stop offset="0" stop-color="#00f"/> <stop offset="1" stop-opacity="0"/> <stop offset="1" stop-opacity="0"/> </linearGradient> <linearGradient id="mxa-a"> <stop offset="0" stop-color="#4cf"/> <stop offset=".662" stop-color="#53e"/> <stop offset="1" stop-color="#93d"/> </linearGradient> <linearGradient id="mxa-c" x1="117.847" x2="1000" y1="760.536" y2="500" gradientUnits="userSpaceOnUse" href="#mxa-a"/> <radialGradient id="mxa-d" cx="-87.392" cy="1166.116" r="500" fx="-87.392" fy="1166.116" gradientTransform="rotate(51.356 1551.478 559.3)scale(2.42703433 1)" gradientUnits="userSpaceOnUse" href="#mxa-b"/> </defs> <rect width="1000" height="1000" fill="url(#mxa-c)" ry="249.681"/> <rect width="1000" height="1000" fill="url(#mxa-d)" ry="249.681"/> <path fill="#fff" fill-rule="evenodd" d="M508.211 878.328c-75.007 0-109.864-10.95-170.453-54.75-38.325 49.275-159.686 87.783-164.979 21.9 0-49.456-10.95-91.248-23.36-136.873-14.782-56.21-31.572-118.807-31.572-209.508 0-216.626 177.754-379.597 388.357-379.597 210.785 0 375.947 171.001 375.947 381.604.707 207.346-166.595 376.118-373.94 377.224m3.103-571.585c-102.564-5.292-182.499 65.7-200.201 177.024-14.6 92.162 11.315 204.398 33.397 210.238 10.585 2.555 37.23-18.98 53.837-35.587a189.8 189.8 0 0 0 92.71 33.032c106.273 5.112 197.08-75.794 204.215-181.95 4.154-106.382-77.67-196.486-183.958-202.574Z" clip-rule="evenodd"/> </svg></span>
+                <span class="c-text"><b>MAX</b><i data-contact-text="max">max.ru/aleksandr_tutor</i></span>
+              </a>
+              <a class="contact-row" href="https://wa.me/79991234567" data-contact="whatsapp" target="_blank" rel="noopener">
+                <span class="c-icon ic-wa" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="24" fill="#25D366"/><path fill="#fff" transform="translate(7.2 7.2) scale(1.4)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span>
+                <span class="c-text"><b>WhatsApp</b><i data-contact-text="whatsapp">+7 999 123-45-67</i></span>
+              </a>
+            </div>
+            <div class="info-card" data-reveal data-delay="180">
+              <div class="info-line">🕘 <span><b>Отвечаю</b><i>ежедневно с 9:00 до 21:00 (МСК)</i></span></div>
+              <div class="info-line">🌍 <span><b>Формат</b><i>онлайн — из любой точки мира</i></span></div>
+              <div class="info-line">🎁 <span><b>Первое занятие</b><i>знакомство и диагностика знаний</i></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Подвал ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top">
+          <span class="logo-mark" aria-hidden="true">π</span>
+          <span class="logo-text">Аксиома</span>
+        </a>
+        <p data-c="footer.about">Репетитор по математике и информатике. ОГЭ, ЕГЭ и CSCA — понятно, интересно, на результат.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Разделы</h4>
+        <a href="#about">Обо мне</a>
+        <a href="#subjects">Обучение</a>
+        <a href="#pricing">Тарифы</a>
+        <a href="#csca">CSCA</a>
+      </div>
+      <div class="footer-col">
+        <h4>Ученикам</h4>
+        <a href="#reviews">Отзывы</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#group">Собрать группу</a>
+        <a href="#contact">Записаться</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-c="footer.contactsTitle">Контакты</h4>
+        <div class="footer-social">
+          <a href="https://t.me/aleksandr_tutor" data-contact="telegram" class="soc soc-tg" aria-label="Telegram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="12" fill="#fff"/><path fill="#26A5E4" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+          <a href="https://vk.com/aleksandr_tutor" data-contact="vk" class="soc soc-vk" aria-label="ВКонтакте" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="5.5" fill="#fff"/><path fill="#0077FF" d="m9.489.004.729-.003h3.564l.73.003.914.01.433.007.418.011.403.014.388.016.374.021.36.025.345.03.333.033c1.74.196 2.933.616 3.833 1.516.9.9 1.32 2.092 1.516 3.833l.034.333.029.346.025.36.02.373.025.588.012.41.013.644.009.915.004.98-.001 3.313-.003.73-.01.914-.007.433-.011.418-.014.403-.016.388-.021.374-.025.36-.03.345-.033.333c-.196 1.74-.616 2.933-1.516 3.833-.9.9-2.092 1.32-3.833 1.516l-.333.034-.346.029-.36.025-.373.02-.588.025-.41.012-.644.013-.915.009-.98.004-3.313-.001-.73-.003-.914-.01-.433-.007-.418-.011-.403-.014-.388-.016-.374-.021-.36-.025-.345-.03-.333-.033c-1.74-.196-2.933-.616-3.833-1.516-.9-.9-1.32-2.092-1.516-3.833l-.034-.333-.029-.346-.025-.36-.02-.373-.025-.588-.012-.41-.013-.644-.009-.915-.004-.98.001-3.313.003-.73.01-.914.007-.433.011-.418.014-.403.016-.388.021-.374.025-.36.03-.345.033-.333c.196-1.74.616-2.933 1.516-3.833.9-.9 2.092-1.32 3.833-1.516l.333-.034.346-.029.36-.025.373-.02.588-.025.41-.012.644-.013.915-.009ZM6.79 7.3H4.05c.13 6.24 3.25 9.99 8.72 9.99h.31v-3.57c2.01.2 3.53 1.67 4.14 3.57h2.84c-.78-2.84-2.83-4.41-4.11-5.01 1.28-.74 3.08-2.54 3.51-4.98h-2.58c-.56 1.98-2.22 3.78-3.8 3.95V7.3H10.5v6.92c-1.6-.4-3.62-2.34-3.71-6.92Z"/></svg></a>
+          <a href="https://max.ru/aleksandr_tutor" data-contact="max" class="soc soc-max" aria-label="MAX" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="brand-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"> <defs> <linearGradient id="mxb-b"> <stop offset="0" stop-color="#00f"/> <stop offset="1" stop-opacity="0"/> <stop offset="1" stop-opacity="0"/> </linearGradient> <linearGradient id="mxb-a"> <stop offset="0" stop-color="#4cf"/> <stop offset=".662" stop-color="#53e"/> <stop offset="1" stop-color="#93d"/> </linearGradient> <linearGradient id="mxb-c" x1="117.847" x2="1000" y1="760.536" y2="500" gradientUnits="userSpaceOnUse" href="#mxb-a"/> <radialGradient id="mxb-d" cx="-87.392" cy="1166.116" r="500" fx="-87.392" fy="1166.116" gradientTransform="rotate(51.356 1551.478 559.3)scale(2.42703433 1)" gradientUnits="userSpaceOnUse" href="#mxb-b"/> </defs> <rect width="1000" height="1000" fill="url(#mxb-c)" ry="249.681"/> <rect width="1000" height="1000" fill="url(#mxb-d)" ry="249.681"/> <path fill="#fff" fill-rule="evenodd" d="M508.211 878.328c-75.007 0-109.864-10.95-170.453-54.75-38.325 49.275-159.686 87.783-164.979 21.9 0-49.456-10.95-91.248-23.36-136.873-14.782-56.21-31.572-118.807-31.572-209.508 0-216.626 177.754-379.597 388.357-379.597 210.785 0 375.947 171.001 375.947 381.604.707 207.346-166.595 376.118-373.94 377.224m3.103-571.585c-102.564-5.292-182.499 65.7-200.201 177.024-14.6 92.162 11.315 204.398 33.397 210.238 10.585 2.555 37.23-18.98 53.837-35.587a189.8 189.8 0 0 0 92.71 33.032c106.273 5.112 197.08-75.794 204.215-181.95 4.154-106.382-77.67-196.486-183.958-202.574Z" clip-rule="evenodd"/> </svg></a>
+          <a href="https://wa.me/79991234567" data-contact="whatsapp" class="soc soc-wa" aria-label="WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="24" fill="#25D366"/><path fill="#fff" transform="translate(7.2 7.2) scale(1.4)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Аксиома · Все права защищены</span>
+      <span>Сделано с ❤️ и математикой</span>
+    </div>
+  </footer>
+
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+  <script src="content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
