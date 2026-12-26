@@ -1,0 +1,6 @@
+@media (max-width: 560px) {
+  .hero-art .speech { font-size: 17px; width: 200px; translate: calc(-50% + 211px) 0; }
+}
+@media (max-width: 380px) {
+  .hero-art .speech { translate: calc(-50% + 185px) 0; }
+}
