@@ -73,7 +73,14 @@
 /* ---------- База ---------- */
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  overflow-x: clip;
+  overscroll-behavior-x: none;
+  /* тёмный фон html = продолжение футера при overscroll снизу (iOS Safari красит им область за документом) */
+  background: #131F24;
+}
 
 body {
   font-family: "Nunito", "Apple Color Emoji", "Twemoji", "Segoe UI Emoji", "Noto Color Emoji", "Segoe UI", system-ui, sans-serif;
@@ -82,6 +89,7 @@ body {
   background: #F2F7FB;
   line-height: 1.5;
   overflow-x: hidden;
+  overflow-x: clip;
 }
 
 img, svg { display: block; max-width: 100%; }
@@ -1270,9 +1278,9 @@ h3 { font-size: 22px; }
   .section-head-row { flex-direction: column; gap: 6px; margin-bottom: 26px; }
   .section-head-row .section-head { text-align: center; }
   .system-head .head-mascot { margin-bottom: 0; }
-  .faq-head { flex-direction: row; align-items: center; justify-content: center; gap: 12px; }
+  .faq-head { flex-direction: row; align-items: center; justify-content: center; gap: 14px; }
   .faq-head .section-head { text-align: left; }
-  .faq-head .head-mascot { width: clamp(80px, 11vw, 120px); }
+  .faq-head .head-mascot { width: clamp(110px, 13vw, 132px); }
   .about-grid { grid-template-columns: 1fr; gap: 40px; }
   .about-photo { max-width: 420px; margin: 0 auto 26px; }
   .price-card { flex-basis: calc((100% - var(--pgap)) / 2); }
@@ -1347,30 +1355,30 @@ h3 { font-size: 22px; }
   .subject-card { padding: 28px; }
   .price-card { padding: 30px 22px 24px; }
   .price b { font-size: 38px; }
-  .group-banner { padding: 28px 22px 26px; border-radius: 32px; }
+  .group-banner { padding: 32px 22px 58px; border-radius: 32px; }
   .group-text h2 { font-size: 28px; }
-  .group-text p { font-size: 15.5px; line-height: 1.55; }
-  .group-price-line { padding: 10px 14px; font-size: 15px; margin: 14px 0 18px; }
-  .group-art { position: absolute; right: 4px; bottom: -8px; width: 104px; max-width: none; margin: 0; }
-  .group-mascot { width: 104px; }
+  .group-text p { font-size: 16px; line-height: 1.6; }
+  .group-price-line { padding: 12px 16px; font-size: 15.5px; margin: 16px 0 20px; }
+  .group-art { position: absolute; right: 2px; bottom: -8px; width: 128px; max-width: none; margin: 0; }
+  .group-mascot { width: 128px; }
   .g-price { display: none; }
   .g-price { font-size: 20px; }
   .success-mascot { width: 120px; }
   .china-card { padding: 20px 22px 24px; }
   .china-title { font-size: 32px; }
-  .csca-grid { gap: 24px; }
-  .csca-text p { font-size: 16px; line-height: 1.6; margin-bottom: 12px; }
-  .csca-list { margin: 14px 0 18px; }
-  .csca-list li { padding: 5px 0 5px 30px; font-size: 15px; }
-  .csca-list li::before { width: 22px; height: 22px; top: 4px; font-size: 12px; }
+  .csca-grid { gap: 28px; }
+  .csca-text p { font-size: 16.5px; line-height: 1.65; margin-bottom: 13px; }
+  .csca-list { margin: 16px 0 20px; }
+  .csca-list li { padding: 6px 0 6px 32px; font-size: 15.5px; }
+  .csca-list li::before { width: 24px; height: 24px; top: 4px; font-size: 13px; }
   .csca-prices { gap: 10px; flex-wrap: nowrap; }
-  .csca-price { flex: 1 1 0; padding: 10px 12px; }
-  .csca-price b { font-size: 22px; }
+  .csca-price { flex: 1 1 0; padding: 12px 14px; }
+  .csca-price b { font-size: 24px; }
   .csca-price i { font-size: 12px; }
-  .csca-note { margin-bottom: 16px; }
-  .csca-art { flex-direction: row; align-items: flex-end; justify-content: center; max-width: 100%; }
-  .csca-mascot { width: 102px; margin: 0 -22px 0 0; }
-  .csca-art .china-card.doc { width: 270px; max-width: 270px; flex: 0 0 270px; padding: 16px 16px 14px; }
+  .csca-note { margin-bottom: 18px; }
+  .csca-art { flex-direction: row; align-items: flex-end; justify-content: center; max-width: none; margin: 0 -10px; }
+  .csca-mascot { width: 115px; margin: 0 -21px 0 0; }
+  .csca-art .china-card.doc { width: 280px; max-width: 280px; flex: 0 0 280px; padding: 16px 16px 14px; }
   .doc-flag { width: 36px; height: 24px; }
   .doc-head { gap: 8px; }
   .doc-org, .doc-num { font-size: 8.5px; }
@@ -1397,7 +1405,7 @@ h3 { font-size: 22px; }
   .form-row-split { grid-template-columns: 1fr 1fr; gap: 10px; }
   .field { margin-bottom: 10px; }
   .field > span { font-size: 13px; margin-bottom: 4px; }
-  .field input, .field select, .field textarea { padding: 10px 12px; border-radius: 12px; font-size: 15px; }
+  .field input, .field select, .field textarea { padding: 10px 12px; border-radius: 12px; font-size: 16px; }
   .field select { background-position: right 12px center; padding-right: 36px; }
   .field textarea { min-height: 0; height: 74px; }
   .form-legal { font-size: 11px; margin-top: 8px; line-height: 1.4; }
@@ -1414,6 +1422,11 @@ h3 { font-size: 22px; }
 
 @media (max-width: 380px) {
   .speech { translate: calc(-50% + 82px) 0; }
+  .group-actions .btn { padding: 12px 20px; font-size: 15px; }
+  .group-mascot { width: 116px; }
+  .group-art { width: 116px; }
+  .faq-head .head-mascot { width: 98px; }
+  .faq-head h2 { font-size: 25px; }
 }
 
 /* ---------- Уважение к настройкам движения ---------- */
