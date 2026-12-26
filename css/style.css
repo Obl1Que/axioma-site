@@ -1427,7 +1427,6 @@ h3 { font-size: 22px; }
   .c-text i { font-size: 13px; }
   .footer-grid { grid-template-columns: 1fr; gap: 30px; }
   .footer-bottom { justify-content: center; text-align: center; }
-  .footer { padding-bottom: calc(110px + env(safe-area-inset-bottom, 0px)); }
 }
 
 @media (max-width: 380px) {
