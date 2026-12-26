@@ -604,10 +604,11 @@ h3 { font-size: 22px; }
   display: flex;
   gap: var(--pgap);
   overflow-x: auto;
+  overflow-y: hidden;
   scroll-snap-type: x mandatory;
   scroll-behavior: smooth;
-  padding: 24px 2px 24px;
-  margin: -24px -2px -24px;
+  padding: 24px 2px 30px;
+  margin: -24px -2px -30px;
   scrollbar-width: none;
   -ms-overflow-style: none;
   -webkit-overflow-scrolling: touch;
@@ -1005,10 +1006,11 @@ h3 { font-size: 22px; }
   display: flex;
   gap: var(--rgap);
   overflow-x: auto;
+  overflow-y: hidden;
   scroll-snap-type: x mandatory;
   scroll-behavior: smooth;
-  padding: 8px 2px 22px;
-  margin: -8px -2px -22px;
+  padding: 8px 2px 30px;
+  margin: -8px -2px -30px;
   scrollbar-width: none;
   -ms-overflow-style: none;
   -webkit-overflow-scrolling: touch;
@@ -1267,10 +1269,11 @@ h3 { font-size: 22px; }
     display: flex;
     gap: 16px;
     overflow-x: auto;
+    overflow-y: hidden;
     scroll-snap-type: x mandatory;
     scroll-behavior: smooth;
-    padding: 6px 2px 16px;
-    margin: -6px -2px -16px;
+    padding: 6px 2px 30px;
+    margin: -6px -2px -30px;
     scrollbar-width: none;
     -ms-overflow-style: none;
     -webkit-overflow-scrolling: touch;
@@ -1424,6 +1427,7 @@ h3 { font-size: 22px; }
   .c-text i { font-size: 13px; }
   .footer-grid { grid-template-columns: 1fr; gap: 30px; }
   .footer-bottom { justify-content: center; text-align: center; }
+  .footer { padding-bottom: calc(110px + env(safe-area-inset-bottom, 0px)); }
 }
 
 @media (max-width: 380px) {
@@ -1445,8 +1449,12 @@ h3 { font-size: 22px; }
   .hero-text > .hero-actions { order: 4; margin-top: 8px; }
   .hero-text > .hero-stats { order: 5; margin-top: 12px; }
   .hero-art .speech { font-size: 19px; }
-  .hero-art .chip { font-size: 24px; }
-  .hero-art .hero-pill { font-size: 20px; }
+  .hero-art .chip { font-size: 21px; padding: 6px 10px; }
+  .hero-art .chip-pi { top: 50px; left: -28px; }
+  .hero-art .chip-sqrt { top: 138px; right: -14px; }
+  .hero-art .chip-sqr { bottom: 250px; left: -24px; }
+  .hero-art .chip-code { bottom: 110px; right: -14px; }
+  .hero-art .hero-pill { font-size: 20px; left: -16px; }
 }
 
 /* На сенсорных экранах :hover «залипает» после тапа/свайпа — убираем подъём карточек в каруселях */

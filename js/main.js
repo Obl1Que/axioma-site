@@ -280,7 +280,10 @@
 
     if (prevBtn) prevBtn.addEventListener("click", () => go(current() - 1));
     if (nextBtn) nextBtn.addEventListener("click", () => go(current() + 1));
-    track.addEventListener("scroll", () => requestAnimationFrame(update), { passive: true });
+    track.addEventListener("scroll", () => {
+      if (track.scrollTop !== 0) track.scrollTop = 0;
+      requestAnimationFrame(update);
+    }, { passive: true });
 
     let rz = 0;
     window.addEventListener("resize", () => {
