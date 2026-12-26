@@ -1,0 +1,26 @@
+const { chromium } = require("playwright-core");
+(async () => {
+  const b = await chromium.launch({ channel: "msedge" });
+  const p = await b.newPage({ viewport: { width: 390, height: 844 } });
+  await p.goto("file:///C:/Users/Obl1Que/Desktop/site/index.html", { waitUntil: "load" });
+  await p.waitForTimeout(800);
+  await p.evaluate(() => document.querySelectorAll("[data-reveal]").forEach((el) => el.classList.add("in")));
+  await p.waitForTimeout(300);
+  const st = (sel, dotSel) => p.evaluate(([sel, dotSel]) => { const t = document.querySelector(sel); const dots = Array.from(document.querySelectorAll(dotSel + " .price-dot")); return { sl: Math.round(t.scrollLeft), sw: t.scrollWidth, cw: t.clientWidth, dots: dots.length, active: dots.findIndex((d) => d.classList.contains("is-active")) }; }, [sel, dotSel]);
+  console.log("390 initial:", JSON.stringify({ s: await st("#subject-track", ".subject-dots"), r: await st("#review-track", ".review-dots"), p: await st("#price-track", ".price-carousel .price-dots") }));
+  await p.locator(".subject-next").click(); await p.waitForTimeout(700);
+  console.log("subject after next:", JSON.stringify(await st("#subject-track", ".subject-dots")));
+  await p.locator(".subject-next").click(); await p.waitForTimeout(700); await p.locator(".subject-next").click(); await p.waitForTimeout(700);
+  console.log("subject after 3 next:", JSON.stringify(await st("#subject-track", ".subject-dots")), "nextDisabled:", await p.locator(".subject-next").isDisabled());
+  await p.locator(".subject-dots .price-dot").first().click(); await p.waitForTimeout(700);
+  console.log("subject dot0:", JSON.stringify(await st("#subject-track", ".subject-dots")));
+  await p.locator(".review-next").click(); await p.waitForTimeout(700);
+  console.log("reviews after next:", JSON.stringify(await st("#review-track", ".review-dots")));
+  const vis = await p.evaluate(() => Array.from(document.querySelectorAll(".review-card")).map((c) => c.classList.contains("in") + ":" + getComputedStyle(c).opacity));
+  console.log("review reveal:", JSON.stringify(vis));
+  await p.setViewportSize({ width: 768, height: 900 }); await p.waitForTimeout(500);
+  console.log("768:", JSON.stringify({ s: await st("#subject-track", ".subject-dots"), r: await st("#review-track", ".review-dots"), p: await st("#price-track", ".price-carousel .price-dots") }), "sysDisplay:", await p.evaluate(() => getComputedStyle(document.querySelector(".system-grid")).display));
+  await p.setViewportSize({ width: 1440, height: 900 }); await p.waitForTimeout(500);
+  console.log("1440:", JSON.stringify({ r: await st("#review-track", ".review-dots"), p: await st("#price-track", ".price-carousel .price-dots") }), "sysDisplay:", await p.evaluate(() => getComputedStyle(document.querySelector(".system-grid")).display), "subjectDots:", await p.evaluate(() => document.querySelectorAll(".subject-dots .price-dot").length));
+  await b.close();
+})().catch((e) => { console.error(e); process.exit(1); });

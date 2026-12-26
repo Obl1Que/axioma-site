@@ -71,7 +71,7 @@
           <div class="hero-stats" data-reveal data-delay="320">
             <div class="stat"><b><span data-count="6">0</span>+</b><i>лет опыта</i></div>
             <div class="stat"><b><span data-count="120">0</span>+</b><i>учеников</i></div>
-            <div class="stat"><b><span data-count="85">0</span></b><i>средний балл ЕГЭ</i></div>
+            <div class="stat"><b><span data-count="87">0</span></b><i>средний балл ЕГЭ</i></div>
           </div>
         </div>
         <div class="hero-art-wrap" data-reveal data-delay="200">
@@ -142,7 +142,7 @@
             </ul>
             <div class="about-stats">
               <div class="mini-stat" data-reveal><b><span data-count="120">0</span>+</b><i>учеников</i></div>
-             <div class="mini-stat" data-reveal><b><span data-count="85">0</span></b><i>средний балл ЕГЭ</i></div>
+             <div class="mini-stat" data-reveal><b><span data-count="87">0</span></b><i>средний балл ЕГЭ</i></div>
               <div class="mini-stat" data-reveal><b><span data-count="6">0</span>+ лет</b><i>опыта преподавания</i></div>
               <div class="mini-stat" data-reveal><b>4.9★</b><i>оценка родителей</i></div>
             </div>
@@ -162,7 +162,7 @@
             <p class="section-sub" data-c="subjects.subtitle">Не набор случайных занятий, а понятный маршрут: от диагностики знаний до результата.</p>
           </div>
         </div>
-        <div class="subject-grid system-grid">
+        <div class="subject-grid system-grid" id="subject-track">
           <article class="subject-card system-card" data-reveal>
             <div class="system-top">
               <span class="system-icon si-1" aria-hidden="true">🎓</span>
@@ -195,6 +195,11 @@
             <h3>Контроль прогресса, а не иллюзия обучения</h3>
             <p>Регулярные срезы, тестирование и понятная шкала прогресса. Вы всегда знаете, на каком вы уровне и куда идёте дальше.</p>
           </article>
+        </div>
+        <div class="price-nav subject-nav" aria-label="Листать систему обучения">
+          <button type="button" class="price-arrow subject-prev" aria-label="Предыдущий пункт">←</button>
+          <div class="price-dots subject-dots"></div>
+          <button type="button" class="price-arrow subject-next" aria-label="Следующий пункт">→</button>
         </div>
       </div>
     </section>
@@ -442,7 +447,7 @@
           </div>
           <img class="head-mascot" src="img/mascot-like.png" alt="" aria-hidden="true" width="1022" height="1056" data-reveal data-delay="80">
         </div>
-        <div class="reviews-grid">
+        <div class="reviews-grid" id="review-track">
          <article class="review-card" data-reveal>
             <div class="stars" role="img" aria-label="Оценка 5 из 5">★★★★★</div>
             <p>«Дочь пришла с тройкой по алгебре, а через полгода — твёрдая пятёрка. Спасибо за терпение и умение объяснять!»</p>
@@ -458,6 +463,11 @@
             <p>«Сын занимается математикой уже 4 года и всегда ждёт занятия. Это дорогого стоит — спасибо!»</p>
             <div class="review-author"><span class="avatar av-3">О</span><div><b>Ольга</b><i>мама ученика 6 класса</i></div></div>
           </article>
+        </div>
+        <div class="price-nav reviews-nav" aria-label="Листать отзывы">
+          <button type="button" class="price-arrow review-prev" aria-label="Предыдущий отзыв">←</button>
+          <div class="price-dots review-dots"></div>
+          <button type="button" class="price-arrow review-next" aria-label="Следующий отзыв">→</button>
         </div>
       </div>
     </section>
@@ -514,7 +524,7 @@
                   <input type="text" name="contact" placeholder="+7 900 000-00-00 или @nick" data-c-placeholder="contact.form.placeholders.contact" required>
                 </label>
               </div>
-              <div class="form-row">
+              <div class="form-row form-row-split">
                 <label class="field">
                   <span data-c="contact.form.labels.grade">Класс</span>
                   <select name="grade">
@@ -578,11 +588,11 @@
                 <span class="c-icon ic-wa" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="24" fill="#25D366"/><path fill="#fff" transform="translate(7.2 7.2) scale(1.4)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span>
                 <span class="c-text"><b>WhatsApp</b><i data-contact-text="whatsapp">+7 999 123-45-67</i></span>
               </a>
-            </div>
-            <div class="info-card" data-reveal data-delay="180">
-              <div class="info-line">🕘 <span><b>Отвечаю</b><i>ежедневно с 9:00 до 21:00 (МСК)</i></span></div>
-              <div class="info-line">🌍 <span><b>Формат</b><i>онлайн — из любой точки мира</i></span></div>
-              <div class="info-line">🎁 <span><b>Первое занятие</b><i>знакомство и диагностика знаний</i></span></div>
+              <div class="info-card" data-reveal data-delay="180">
+                <div class="info-line">🕘 <span><b>Отвечаю</b><i>ежедневно с 9:00 до 21:00 (МСК)</i></span></div>
+                <div class="info-line">🌍 <span><b>Формат</b><i>онлайн — из любой точки мира</i></span></div>
+                <div class="info-line">🎁 <span><b>Первое занятие</b><i>знакомство и диагностика знаний</i></span></div>
+              </div>
             </div>
           </div>
         </div>

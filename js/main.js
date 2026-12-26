@@ -209,15 +209,17 @@
 
   applyContent();
 
-  /* ---------- Карусель тарифов: стрелки, точки, свайп ---------- */
-  function initPriceCarousel() {
-    const track = $("#price-track");
+  /* ---------- Карусели: стрелки, точки, свайп (тарифы, система обучения, отзывы) ---------- */
+  function initCarousel(cfg) {
+    const track = cfg.track;
     if (!track) return;
-    const cards = $$(".price-card", track);
+    const cards = $$(cfg.item, track);
     if (cards.length < 2) return;
-    const prevBtn = $(".price-prev");
-    const nextBtn = $(".price-next");
-    const dotsBox = $(".price-dots");
+    const prevBtn = cfg.prev || null;
+    const nextBtn = cfg.next || null;
+    const dotsBox = cfg.dots || null;
+    const enabled = cfg.enabled || (() => true);
+    const label = cfg.label || "Страница";
     let step = 0;
     let pages = 1;
     let dots = [];
@@ -256,11 +258,24 @@
         const d = document.createElement("button");
         d.type = "button";
         d.className = "price-dot";
-        d.setAttribute("aria-label", "Тарифы: страница " + (i + 1) + " из " + pages);
+        d.setAttribute("aria-label", label + ": страница " + (i + 1) + " из " + pages);
         d.addEventListener("click", () => go(i));
         dotsBox.appendChild(d);
         dots.push(d);
       }
+    };
+
+    const refresh = () => {
+      if (!enabled()) {
+        if (dotsBox) dotsBox.innerHTML = "";
+        dots = [];
+        if (prevBtn) prevBtn.disabled = true;
+        if (nextBtn) nextBtn.disabled = true;
+        return;
+      }
+      measure();
+      buildDots();
+      update();
     };
 
     if (prevBtn) prevBtn.addEventListener("click", () => go(current() - 1));
@@ -270,15 +285,28 @@
     let rz = 0;
     window.addEventListener("resize", () => {
       clearTimeout(rz);
-      rz = setTimeout(() => { measure(); buildDots(); update(); }, 120);
+      rz = setTimeout(refresh, 120);
     });
 
-    measure();
-    buildDots();
-    update();
+    refresh();
   }
 
-  initPriceCarousel();
+  initCarousel({
+    track: $("#price-track"), item: ".price-card",
+    prev: $(".price-carousel .price-prev"), next: $(".price-carousel .price-next"), dots: $(".price-carousel .price-dots"),
+    label: "Тарифы"
+  });
+  initCarousel({
+    track: $("#subject-track"), item: ".system-card",
+    prev: $(".subject-nav .subject-prev"), next: $(".subject-nav .subject-next"), dots: $(".subject-nav .subject-dots"),
+    label: "Система обучения",
+    enabled: () => window.matchMedia("(max-width: 980px)").matches
+  });
+  initCarousel({
+    track: $("#review-track"), item: ".review-card",
+    prev: $(".reviews-nav .review-prev"), next: $(".reviews-nav .review-next"), dots: $(".reviews-nav .review-dots"),
+    label: "Отзывы"
+  });
 
   /* Подставляем контакты во все ссылки сайта */
   $$("[data-contact]").forEach((el) => {
