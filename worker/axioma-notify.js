@@ -6,7 +6,8 @@
    Секреты (Settings → Variables and Secrets):
    BOT_TOKEN, CHAT_ID — Telegram-бот;
    RESEND_API_KEY, MAIL_TO, MAIL_FROM — почта;
-   VK_TOKEN, VK_PEER_ID — сообщество ВК.
+   VK_TOKEN, VK_PEER_ID — сообщество ВК;
+   MAX_TOKEN, MAX_USER_ID — бот в MAX (мессенджер max.ru).
    ============================================================ */
 
 const ALLOWED_ORIGIN = "https://obl1que.github.io";
@@ -70,6 +71,19 @@ async function sendVk(env, text) {
   return true;
 }
 
+async function sendMax(env, text) {
+  const r = await fetch("https://platform-api.max.ru/messages?user_id=" + encodeURIComponent(env.MAX_USER_ID), {
+    method: "POST",
+    headers: { "Authorization": env.MAX_TOKEN, "Content-Type": "application/json" },
+    body: JSON.stringify({ text })
+  });
+  const j = await r.json().catch(() => null);
+  if (!r.ok || !j || j.code || !j.message || typeof j.message === "string") {
+    throw new Error((j && typeof j.message === "string" && j.message) || ("max error " + r.status));
+  }
+  return true;
+}
+
 export default {
   async fetch(request, env) {
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS });
@@ -90,6 +104,7 @@ export default {
         ["email", () => sendEmail(env, text)],
         ["vk", () => sendVk(env, text)]
       ];
+      if (env.MAX_TOKEN && env.MAX_USER_ID) jobs.push(["max", () => sendMax(env, text)]);
       const results = await Promise.allSettled(jobs.map((job) => job[1]()));
       const channels = {};
       results.forEach((res, i) => {
