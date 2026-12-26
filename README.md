@@ -49,7 +49,7 @@ Timeweb, Beget и т.п.).
 | `img/dragon.png`, `img/dragon.svg` | водяной знак-дракон на CSCA-документе (CC BY 3.0) |
 | `fonts/` | исходные файлы шрифтов (уже встроены в CSS, папку можно удалить) |
 | `screenshots/` | скриншоты этапов разработки (локально, в git не входят — ~360 МБ) |
-| `worker/` | исходник Cloudflare Worker для уведомлений в Telegram, на почту и в ВК (все токены — в секретах Cloudflare) |
+| `worker/` | исходник Cloudflare Worker для уведомлений в Telegram, на почту, в ВК и MAX (все токены — в секретах Cloudflare) |
 | `tools/` | служебные скрипты проверок и скриншотов (можно удалить перед публикацией) |
 
 ## Что заменить своими данными
@@ -131,15 +131,15 @@ CSS-анимация `glyphDrift` + случайные смещения зада
 
 Заявка сохраняется в localStorage браузера (ключ `axioma-leads`, смотрите в DevTools)
 и предлагает продублировать её в Telegram/WhatsApp. Дополнительно заявка автоматически уходит
-в Telegram, на почту и в ВК (раздел ниже).
+в Telegram, на почту, в ВК и MAX (раздел ниже).
 
-## Уведомления: Telegram, почта, ВК (через Cloudflare Worker)
+## Уведомления: Telegram, почта, ВК, MAX (через Cloudflare Worker)
 
-Когда посетитель отправляет форму, заявка уходит **в Telegram, на почту и в ВК** через
+Когда посетитель отправляет форму, заявка уходит **в Telegram, на почту, в ВК и MAX** через
 небольшой бесплатный Cloudflare Worker — все токены лежат в его секретах, поэтому
 в коде сайта и в публичном репозитории их нет.
 
-Схема: `форма → POST на https://axioma-notify.obl1que.workers.dev/ → Telegram + Resend (email) + ВК (сообщество)`.
+Схема: `форма → POST на https://axioma-notify.obl1que.workers.dev/ → Telegram + Resend (email) + ВК (сообщество) + MAX (бот)`.
 
 В `content.js` лежит только адрес воркера:
 
@@ -158,9 +158,10 @@ Workers & Pages → axioma-notify → Settings → Variables and Secrets (тип
 | `BOT_TOKEN`, `CHAT_ID` | Telegram-бот и ваш chat_id |
 | `RESEND_API_KEY`, `MAIL_TO`, `MAIL_FROM` | почта через Resend (отправитель — onboarding@resend.dev, получатель — адрес аккаунта Resend) |
 | `VK_TOKEN`, `VK_PEER_ID` | токен сообщества «Аксиома - заявки» (право «Сообщения сообщества») и ваш числовой VK ID |
+| `MAX_TOKEN`, `MAX_USER_ID` | токен бота MAX («Аксиома - уведомления») и ваш user_id в MAX |
 
-Воркер отправляет все три канала параллельно и возвращает статусы:
-`{ ok: true, channels: { telegram: true, email: true, vk: true } }`. Если один канал
+Воркер отправляет все каналы параллельно и возвращает статусы:
+`{ ok: true, channels: { telegram: true, email: true, vk: true, max: true } }`. Если один канал
 не сработал — остальные всё равно доставляются.
 
 Если нужно поменять бота: @BotFather → `/newbot` → новый токен; chat_id узнать через
@@ -168,6 +169,9 @@ Workers & Pages → axioma-notify → Settings → Variables and Secrets (тип
 только в секрет воркера, не в репозиторий. Почта: Resend позволяет слать с `onboarding@resend.dev`
 только на адрес своего аккаунта; для других адресов нужно верифицировать домен в Resend.
 ВК: сообщество может писать пользователю только после того, как он сам ему написал.
+MAX: бот создаётся через @MasterBot (команда `/create`), затем ему нужно написать — из обновлений
+берётся `user_id`. Отправка идёт на `platform-api.max.ru`: рекомендованный `platform-api2.max.ru`
+Cloudflare не принимает (ошибка 526 — сертификат Минцифры).
 
 **Безопасность:** токены не хранятся в публичном репозитории — только в зашифрованных
 секретах Cloudflare. Воркер делает базовую проверку Origin (принимает запросы с нашего сайта
